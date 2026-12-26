@@ -2,7 +2,7 @@ package com.rockthejvm.strings
 
 import scala.annotation.tailrec
 
-object ParenthesisProblems extends App {
+object ParenthesisProblems {
 
   /*
     "()" => true
@@ -90,6 +90,7 @@ object ParenthesisProblems extends App {
     println(generateAllValidParentheses(10))
   }
 
-  testGenParens()
-
+  def main(args: Array[String]): Unit = {
+    testGenParens()
+  }
 }

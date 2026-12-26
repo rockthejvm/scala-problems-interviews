@@ -1,6 +1,6 @@
 package com.rockthejvm.various
 
-object SierpinskiTriangles extends App {
+object SierpinskiTriangles {
 
   /*
     n = 3
@@ -50,6 +50,7 @@ object SierpinskiTriangles extends App {
     sierpinskiTail(0, List("*")).mkString("\n")
   }
 
-  println(sierpinski(8))
-
+  def main(args: Array[String]): Unit = {
+    println(sierpinski(8))
+  }
 }

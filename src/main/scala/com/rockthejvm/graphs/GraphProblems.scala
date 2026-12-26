@@ -2,7 +2,7 @@ package com.rockthejvm.graphs
 
 import scala.annotation.tailrec
 
-object GraphProblems extends App {
+object GraphProblems {
 
   type Graph[T] = Map[T, Set[T]]
 
@@ -153,4 +153,7 @@ object GraphProblems extends App {
     println(undirectedNetwork("David"))
   }
 
+  def main(args: Array[String]): Unit = {
+    // call any of the test functions above, e.g. testPaths()
+  }
 }

@@ -9,7 +9,7 @@ package com.rockthejvm.recap
   *
   * Daniel @ Rock the JVM
   */
-object ScalaRecap extends App {
+object ScalaRecap {
 
   /**
     * Basics
@@ -69,7 +69,7 @@ object ScalaRecap extends App {
 
   // case classes are lightweight data structures with boilerplate e.g. equals/hashCode already implemented
   case class Person(name: String, age: Int) {
-    def drives(car: Car) = println(s"$name is driving $car") // <-- s-interpolated string
+    infix def drives(car: Car) = println(s"$name is driving $car") // <-- s-interpolated string
   }
 
   // method notation
@@ -138,7 +138,7 @@ object ScalaRecap extends App {
     case 1 => "first"
     case 2 => "second"
     case 3 => "third"
-    case _ => x + "th"
+    case _ => s"${x}th"
   }
 
   val bob = Person("Bob", 22)
@@ -174,6 +174,7 @@ object ScalaRecap extends App {
   // equivalent with new MyRichInt(1).isPositive
   // the auto-conversion is done at compile time
 
-
-
+  def main(args: Array[String]): Unit = {
+    // running this object evaluates all the values and expressions above
+  }
 }

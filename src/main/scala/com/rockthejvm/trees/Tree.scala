@@ -359,7 +359,7 @@ object Tree {
   def apply[T](value: T, left: Tree[T], right: Tree[T]): Tree[T] = Node(value, left, right)
 }
 
-object BinaryTreeProblems extends App {
+object BinaryTreeProblems {
 
   val tree = Node(1,
     Node(2,
@@ -403,33 +403,35 @@ object BinaryTreeProblems extends App {
     )
   )
 
-  /**
-    * Easy problems
-    */
-  println(tree.collectLeaves.map(_.value))
-  println(tree.leafCount)
+  def main(args: Array[String]): Unit = {
+    /**
+      * Easy problems
+      */
+    println(tree.collectLeaves.map(_.value))
+    println(tree.leafCount)
 
-  /**
-    * Medium difficulty problems
-    */
+    /**
+      * Medium difficulty problems
+      */
 
-  // tree size
-  val degenerate = (1 to 100000).foldLeft[Tree[Int]](End)((tree, number) => Node(number, tree, End))
-  println(degenerate.size)
+    // tree size
+    val degenerate = (1 to 100000).foldLeft[Tree[Int]](End)((tree, number) => Node(number, tree, End))
+    println(degenerate.size)
 
-  // collect nodes at a given level
-  println(tree.collectNodes(0).map(_.value))
-  println(tree.collectNodes(2).map(_.value))
-  println(tree.collectNodes(6473).map(_.value))
+    // collect nodes at a given level
+    println(tree.collectNodes(0).map(_.value))
+    println(tree.collectNodes(2).map(_.value))
+    println(tree.collectNodes(6473).map(_.value))
 
-  // mirroring
-  println(tree.mirror)
+    // mirroring
+    println(tree.mirror)
 
-  // same shape as
-  println(tree.sameShapeAs(tree10x))
-  println(tree.sameShapeAs(tree10xExtra))
-  // symmetry
-  println(tree10xExtra.isSymmetrical)
-  // collect nodes as list
-  println(tree.toList)
+    // same shape as
+    println(tree.sameShapeAs(tree10x))
+    println(tree.sameShapeAs(tree10xExtra))
+    // symmetry
+    println(tree10xExtra.isSymmetrical)
+    // collect nodes as list
+    println(tree.toList)
+  }
 }

@@ -2,7 +2,7 @@ package com.rockthejvm.various
 
 import scala.annotation.tailrec
 
-object NQueens extends App {
+object NQueens {
 
 
   def nQueens(n: Int): List[String] = {
@@ -100,9 +100,11 @@ object NQueens extends App {
     nQueensTailrec(0, List(), List()).map(prettyPrint)
   }
 
-  val q8 = nQueens(8)
-  val printableSolution = q8.mkString("\n\n")
+  def main(args: Array[String]): Unit = {
+    val q8 = nQueens(8)
+    val printableSolution = q8.mkString("\n\n")
 
-  println(printableSolution)
-  println(s"Total solutions: ${q8.length}")
+    println(printableSolution)
+    println(s"Total solutions: ${q8.length}")
+  }
 }

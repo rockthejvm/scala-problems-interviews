@@ -618,7 +618,7 @@ object RList {
   }
 }
 
-object ListProblems extends App {
+object ListProblems {
   val aSmallList = 1 :: 2 :: 3 :: RNil // RNil.::(3).::(2).::(1)
   val aLargeList = RList.from(1 to 10000)
   val oneToTen = RList.from(1 to 10)
@@ -689,5 +689,7 @@ object ListProblems extends App {
     println(listToSort.quickSort(ordering))
   }
 
-  testHardFunctions()
+  def main(args: Array[String]): Unit = {
+    testHardFunctions()
+  }
 }

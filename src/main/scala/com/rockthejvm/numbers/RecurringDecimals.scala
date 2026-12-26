@@ -2,7 +2,7 @@ package com.rockthejvm.numbers
 
 import scala.annotation.tailrec
 
-object RecurringDecimals extends App {
+object RecurringDecimals {
 
   def fractionToRecurringDecimals(numerator: Int, denominator: Int): String = {
 
@@ -78,13 +78,15 @@ object RecurringDecimals extends App {
     -not 1/Int.MaxValue
    */
 
-  println(fractionToRecurringDecimals(1, 3))
-  println(fractionToRecurringDecimals(1, 2))
-  println(fractionToRecurringDecimals(4, 2))
-  println(fractionToRecurringDecimals(1, 6))
-  println(fractionToRecurringDecimals(1, 333))
-  println(fractionToRecurringDecimals(1, 7))
-  println(fractionToRecurringDecimals(1, 2003))
-  println(fractionToRecurringDecimals(-1, 2))
-  println(fractionToRecurringDecimals(1, Int.MinValue))
+  def main(args: Array[String]): Unit = {
+    println(fractionToRecurringDecimals(1, 3))
+    println(fractionToRecurringDecimals(1, 2))
+    println(fractionToRecurringDecimals(4, 2))
+    println(fractionToRecurringDecimals(1, 6))
+    println(fractionToRecurringDecimals(1, 333))
+    println(fractionToRecurringDecimals(1, 7))
+    println(fractionToRecurringDecimals(1, 2003))
+    println(fractionToRecurringDecimals(-1, 2))
+    println(fractionToRecurringDecimals(1, Int.MinValue))
+  }
 }

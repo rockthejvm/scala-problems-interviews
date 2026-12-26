@@ -33,7 +33,7 @@ object ReorganizeString {
         organizeTailrec(newCharCount, newChar, acc + newChar)
       }
 
-    implicit val tupleOrdering = Ordering.by[(Char, Int), Int](_._2)
+    implicit val tupleOrdering: Ordering[(Char, Int)] = Ordering.by[(Char, Int), Int](_._2)
 
 
     val charCountQuicker: Map[Char, Int] = string.groupBy(c => c).view.mapValues(_.length).toMap

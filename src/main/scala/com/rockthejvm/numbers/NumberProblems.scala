@@ -70,7 +70,7 @@ object NumberOps {
 
 }
 
-object NumberProblems extends App {
+object NumberProblems {
 
   import NumberOps._
   // implicit class RRichInt is available here
@@ -100,5 +100,7 @@ object NumberProblems extends App {
     println((-2003).decompose)
   }
 
-  testDecompose()
+  def main(args: Array[String]): Unit = {
+    testDecompose()
+  }
 }

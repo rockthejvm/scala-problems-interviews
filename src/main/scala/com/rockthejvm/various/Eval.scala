@@ -3,7 +3,7 @@ package com.rockthejvm.various
 import scala.annotation.tailrec
 
 
-object Eval extends App {
+object Eval {
 
   def eval(expr: String): Int = {
     val operators = Set("+", "-", "*", "/")
@@ -103,11 +103,13 @@ object Eval extends App {
     evalTailrec(getNumbers, getOperators, List(), List())
   }
 
-  println(eval("1 + 2"))
-  println(eval("1 + 2 + 3"))
-  println(eval("1 + 2 * 3"))
-  println(eval("1 * 2 + 3"))
-  println(eval("1 - 2"))
-  println(eval("1 - 2 * 3"))
-  println(eval("1 + 2 * 3 + 4 / 5 + 6 * 7 - 8"))
+  def main(args: Array[String]): Unit = {
+    println(eval("1 + 2"))
+    println(eval("1 + 2 + 3"))
+    println(eval("1 + 2 * 3"))
+    println(eval("1 * 2 + 3"))
+    println(eval("1 - 2"))
+    println(eval("1 - 2 * 3"))
+    println(eval("1 + 2 * 3 + 4 / 5 + 6 * 7 - 8"))
+  }
 }
