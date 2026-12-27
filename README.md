@@ -12,7 +12,7 @@ This repo runs on Scala 3 and JDK 25, but keeps close compatibility with Scala 2
 
 ### How to start
 
-Clone this repository and checkout the `start` tag by running the following in the repo folder:
+Clone this repository and checkout the `start` branch by running the following in the repo folder:
 
 ```
 git checkout start
